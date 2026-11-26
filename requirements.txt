@@ -1,0 +1,3 @@
+# 本專案目前只使用 Python 標準函式庫：
+# sqlite3、http.server、json、pathlib、random、datetime 等。
+# 因此目前沒有需要透過 pip 安裝的第三方套件。

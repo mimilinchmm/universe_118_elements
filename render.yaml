@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: huanjie-118-personality-test
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python web_app.py
+    healthCheckPath: /
